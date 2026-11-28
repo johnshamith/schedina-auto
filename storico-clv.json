@@ -718,5 +718,17 @@
   "clv": 4,
   "minutiPrima": 62,
   "quando": "2026-11-27T17:58:00.297Z"
+ },
+ {
+  "chiave": "2026-11-28|Elche CF|Atlético Madrid|12",
+  "giorno": "2026-11-28",
+  "casa": "Elche CF",
+  "trasf": "Atlético Madrid",
+  "esito": "12",
+  "nostra": 1.27,
+  "chiusura": 1.21,
+  "clv": 5,
+  "minutiPrima": 46,
+  "quando": "2026-11-28T16:43:49.362Z"
  }
 ]
