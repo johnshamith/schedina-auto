@@ -730,5 +730,17 @@
   "clv": 5,
   "minutiPrima": 46,
   "quando": "2026-11-28T16:43:49.362Z"
+ },
+ {
+  "chiave": "2026-11-29|AS Roma|Monza|1",
+  "giorno": "2026-11-29",
+  "casa": "AS Roma",
+  "trasf": "Monza",
+  "esito": "1",
+  "nostra": 1.25,
+  "chiusura": 1.23,
+  "clv": 1.6,
+  "minutiPrima": 10,
+  "quando": "2026-11-29T16:49:56.759Z"
  }
 ]
