@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-03T04:25:23.541Z",
- "chiamateRimaste": "473",
+ "quando": "2026-12-03T07:58:06.236Z",
+ "chiamateRimaste": "464",
  "problemi": [],
  "giorniVisti": [
   {
@@ -9,7 +9,7 @@
   },
   {
    "giorno": "2026-12-04",
-   "gambe": 6
+   "gambe": 7
   },
   {
    "giorno": "2026-12-05",
@@ -51,10 +51,10 @@
    "ora": "17:00",
    "esito": "1",
    "dice": "Manchester United",
-   "quota": 1.54,
-   "quotaMercato": 1.57,
-   "prob": 0.652,
-   "valore": 0.004
+   "quota": 1.55,
+   "quotaMercato": 1.58,
+   "prob": 0.654,
+   "valore": 0.014
   },
   {
    "idEvento": "2c07c0c3ca22cd045e140f4054b91323",
@@ -68,8 +68,8 @@
    "dice": "Marseille",
    "quota": 2.01,
    "quotaMercato": 2.06,
-   "prob": 0.497,
-   "valore": -0.001
+   "prob": 0.496,
+   "valore": -0.002
   },
   {
    "idEvento": "d8cb57580af2597eaa8fff65dce6c22f",
@@ -83,8 +83,8 @@
    "dice": "Borussia Dortmund",
    "quota": 1.46,
    "quotaMercato": 1.48,
-   "prob": 0.683,
-   "valore": -0.002
+   "prob": 0.682,
+   "valore": -0.005
   },
   {
    "idEvento": "f518a80f5839eb0ed1dbb7a3a786b5ce",
@@ -99,6 +99,21 @@
    "quota": 1.95,
    "quotaMercato": 2,
    "prob": 0.509,
+   "valore": -0.008
+  },
+  {
+   "idEvento": "cd71180a378c01105112f52d2764b922",
+   "sportKey": "soccer_germany_bundesliga",
+   "casa": "RB Leipzig",
+   "trasf": "FSV Mainz 05",
+   "campionato": "Bundesliga",
+   "giorno": "2026-12-05",
+   "ora": "16:30",
+   "esito": "1",
+   "dice": "RB Leipzig",
+   "quota": 1.55,
+   "quotaMercato": 1.58,
+   "prob": 0.64,
    "valore": -0.008
   },
   {
@@ -158,7 +173,7 @@
    "dice": "Arsenal",
    "quota": 2.08,
    "quotaMercato": 2.14,
-   "prob": 0.475,
+   "prob": 0.476,
    "valore": -0.011
   },
   {
@@ -173,61 +188,46 @@
    "dice": "Rennes",
    "quota": 2.06,
    "quotaMercato": 2.12,
-   "prob": 0.48,
-   "valore": -0.011
+   "prob": 0.479,
+   "valore": -0.014
   },
   {
-   "idEvento": "cd71180a378c01105112f52d2764b922",
-   "sportKey": "soccer_germany_bundesliga",
-   "casa": "RB Leipzig",
-   "trasf": "FSV Mainz 05",
-   "campionato": "Bundesliga",
-   "giorno": "2026-12-05",
-   "ora": "16:30",
-   "esito": "1",
-   "dice": "RB Leipzig",
-   "quota": 1.56,
-   "quotaMercato": 1.59,
-   "prob": 0.634,
-   "valore": -0.011
-  },
-  {
-   "idEvento": "d896b28c29cd81f60519041d67cd1361",
+   "idEvento": "120fc94554e50c8a69e40fc70338d29d",
    "sportKey": "basketball_euroleague",
-   "casa": "FC Bayern München",
-   "trasf": "Paris Basketball",
+   "casa": "Anadolu Efes",
+   "trasf": "Valencia Basket",
    "campionato": "Basketball Euroleague",
    "giorno": "2026-12-03",
-   "ora": "21:00",
-   "esito": "1",
-   "dice": "vince FC Bayern München",
-   "quota": 1.87,
-   "quotaMercato": 1.92,
-   "prob": 0.528,
-   "valore": -0.012
+   "ora": "19:30",
+   "esito": "2",
+   "dice": "vince Valencia Basket",
+   "quota": 1.84,
+   "quotaMercato": 1.88,
+   "prob": 0.535,
+   "valore": -0.016
   },
   {
-   "idEvento": "7a79498f7d917143e130d512d0521bbe",
-   "sportKey": "basketball_euroleague",
-   "casa": "Saski Baskonia",
-   "trasf": "Maccabi Tel Aviv",
-   "campionato": "Basketball Euroleague",
-   "giorno": "2026-12-03",
-   "ora": "22:00",
+   "idEvento": "e14f8c52d44db0f33abb0c108145fb09",
+   "sportKey": "soccer_italy_serie_a",
+   "casa": "Fiorentina",
+   "trasf": "Cagliari",
+   "campionato": "Serie A",
+   "giorno": "2026-12-07",
+   "ora": "21:45",
    "esito": "1",
-   "dice": "vince Saski Baskonia",
-   "quota": 2.01,
-   "quotaMercato": 2.06,
-   "prob": 0.49,
-   "valore": -0.015
+   "dice": "Fiorentina",
+   "quota": 1.67,
+   "quotaMercato": 1.71,
+   "prob": 0.588,
+   "valore": -0.018
   }
  ],
  "gioca": true,
  "giorno": "2026-12-03",
  "tipo": "DOPPIA",
  "quota": 1.6,
- "probabilita": 0.621,
- "costo": 0.007,
+ "probabilita": 0.625,
+ "costo": 0.001,
  "puntata": 5,
  "vincita": 8,
  "minimo888": 1.49,
@@ -246,7 +246,7 @@
    "dice": "Tottenham Hotspur o pareggio",
    "quota": 1.25,
    "quotaBF": null,
-   "prob": 0.798,
+   "prob": 0.799,
    "nSiti": 24
   },
   {
@@ -260,8 +260,8 @@
    "esito": "1",
    "dice": "vince Real Madrid",
    "quota": 1.28,
-   "quotaBF": 1.26,
-   "prob": 0.778,
+   "quotaBF": 1.25,
+   "prob": 0.782,
    "nSiti": 20
   }
  ],
@@ -275,8 +275,8 @@
    "esito": "1",
    "dice": "vince Fenerbahce SK",
    "quota": 1.38,
-   "quotaBF": 1.35,
-   "prob": 0.738,
+   "quotaBF": 1.33,
+   "prob": 0.732,
    "nSiti": 21
   },
   {
@@ -287,10 +287,10 @@
    "ora": "20:45",
    "esito": "1",
    "dice": "vince Hapoel Tel Aviv",
-   "quota": 1.4,
-   "quotaBF": 1.38,
-   "prob": 0.703,
-   "nSiti": 20
+   "quota": 1.42,
+   "quotaBF": 1.4,
+   "prob": 0.701,
+   "nSiti": 21
   }
  ]
 }
