@@ -1,12 +1,8 @@
 {
- "quando": "2026-12-07T16:28:24.237Z",
- "chiamateRimaste": "420",
+ "quando": "2026-12-07T19:59:44.733Z",
+ "chiamateRimaste": "411",
  "problemi": [],
  "giorniVisti": [
-  {
-   "giorno": "2026-12-07",
-   "gambe": 4
-  },
   {
    "giorno": "2026-12-08",
    "gambe": 1
@@ -29,19 +25,23 @@
   },
   {
    "giorno": "2026-12-13",
-   "gambe": 24
+   "gambe": 25
   },
   {
    "giorno": "2026-12-14",
    "gambe": 4
   },
   {
+   "giorno": "2026-12-18",
+   "gambe": 2
+  },
+  {
    "giorno": "2026-12-19",
-   "gambe": 4
+   "gambe": 7
   },
   {
    "giorno": "2026-12-20",
-   "gambe": 3
+   "gambe": 6
   }
  ],
  "betfair": [
@@ -76,36 +76,6 @@
    "valore": -0.002
   },
   {
-   "idEvento": "69e8360e54f526b39c6a48eb5082592d",
-   "sportKey": "soccer_italy_serie_a",
-   "casa": "Juventus",
-   "trasf": "Monza",
-   "campionato": "Serie A",
-   "giorno": "2026-12-14",
-   "ora": "21:45",
-   "esito": "1",
-   "dice": "Juventus",
-   "quota": 1.45,
-   "quotaMercato": 1.48,
-   "prob": 0.683,
-   "valore": -0.01
-  },
-  {
-   "idEvento": "dce7c3c907eb304c1884dc9f87ecda2f",
-   "sportKey": "soccer_spain_la_liga",
-   "casa": "Sevilla",
-   "trasf": "Málaga",
-   "campionato": "Liga",
-   "giorno": "2026-12-07",
-   "ora": "22:00",
-   "esito": "1",
-   "dice": "Sevilla",
-   "quota": 1.45,
-   "quotaMercato": 1.5,
-   "prob": 0.683,
-   "valore": -0.01
-  },
-  {
    "idEvento": "4ca33aecfb8b326b3972b8d72f3ee179",
    "sportKey": "soccer_epl",
    "casa": "Brighton and Hove Albion",
@@ -118,22 +88,22 @@
    "quota": 1.69,
    "quotaMercato": 1.73,
    "prob": 0.585,
-   "valore": -0.011
+   "valore": -0.012
   },
   {
-   "idEvento": "47d21aa0e127c074ea66dd811163731b",
-   "sportKey": "basketball_nba",
-   "casa": "Chicago Bulls",
-   "trasf": "Brooklyn Nets",
-   "campionato": "NBA",
-   "giorno": "2026-12-08",
-   "ora": "03:10",
+   "idEvento": "2b8890e5bd604e0c0a81a306d2e26db5",
+   "sportKey": "soccer_italy_serie_a",
+   "casa": "Como",
+   "trasf": "Bologna",
+   "campionato": "Serie A",
+   "giorno": "2026-12-12",
+   "ora": "21:45",
    "esito": "1",
-   "dice": "vince Chicago Bulls",
-   "quota": 1.65,
-   "quotaMercato": 1.68,
-   "prob": 0.598,
-   "valore": -0.014
+   "dice": "Como",
+   "quota": 1.6,
+   "quotaMercato": 1.63,
+   "prob": 0.616,
+   "valore": -0.015
   },
   {
    "idEvento": "6531f078db2bf0b53d3ea3c067f0ea9d",
@@ -151,6 +121,21 @@
    "valore": -0.015
   },
   {
+   "idEvento": "b98705db1a69c7166527803c3fb333fb",
+   "sportKey": "soccer_spain_la_liga",
+   "casa": "Villarreal",
+   "trasf": "Rayo Vallecano",
+   "campionato": "Liga",
+   "giorno": "2026-12-12",
+   "ora": "17:15",
+   "esito": "1",
+   "dice": "Villarreal",
+   "quota": 1.67,
+   "quotaMercato": 1.71,
+   "prob": 0.59,
+   "valore": -0.015
+  },
+  {
    "idEvento": "3baadc83020fffc88db62884a1069b73",
    "sportKey": "soccer_germany_bundesliga",
    "casa": "1. FC Köln",
@@ -161,9 +146,54 @@
    "esito": "2",
    "dice": "RB Leipzig",
    "quota": 1.88,
-   "quotaMercato": 1.93,
+   "quotaMercato": 1.94,
    "prob": 0.524,
    "valore": -0.015
+  },
+  {
+   "idEvento": "69e8360e54f526b39c6a48eb5082592d",
+   "sportKey": "soccer_italy_serie_a",
+   "casa": "Juventus",
+   "trasf": "Monza",
+   "campionato": "Serie A",
+   "giorno": "2026-12-14",
+   "ora": "21:45",
+   "esito": "1",
+   "dice": "Juventus",
+   "quota": 1.45,
+   "quotaMercato": 1.48,
+   "prob": 0.679,
+   "valore": -0.016
+  },
+  {
+   "idEvento": "940d19d7badf9ce2d7ed05d9a8554024",
+   "sportKey": "basketball_nba",
+   "casa": "Indiana Pacers",
+   "trasf": "Miami Heat",
+   "campionato": "NBA",
+   "giorno": "2026-12-08",
+   "ora": "02:10",
+   "esito": "1",
+   "dice": "vince Indiana Pacers",
+   "quota": 1.78,
+   "quotaMercato": 1.82,
+   "prob": 0.552,
+   "valore": -0.018
+  },
+  {
+   "idEvento": "2c8e89da011b4cea07b855999e1af51d",
+   "sportKey": "soccer_epl",
+   "casa": "Arsenal",
+   "trasf": "Bournemouth",
+   "campionato": "Premier League",
+   "giorno": "2026-12-13",
+   "ora": "16:00",
+   "esito": "1",
+   "dice": "Arsenal",
+   "quota": 1.6,
+   "quotaMercato": 1.64,
+   "prob": 0.611,
+   "valore": -0.023
   },
   {
    "idEvento": "3687b7421ae896a7d4f204ac3a424207",
@@ -175,126 +205,109 @@
    "ora": "22:00",
    "esito": "2",
    "dice": "Tottenham Hotspur",
-   "quota": 1.79,
-   "quotaMercato": 1.83,
+   "quota": 1.78,
+   "quotaMercato": 1.82,
    "prob": 0.549,
-   "valore": -0.018
+   "valore": -0.024
   },
   {
-   "idEvento": "940d19d7badf9ce2d7ed05d9a8554024",
-   "sportKey": "basketball_nba",
-   "casa": "Indiana Pacers",
-   "trasf": "Miami Heat",
-   "campionato": "NBA",
-   "giorno": "2026-12-08",
-   "ora": "02:10",
+   "idEvento": "df7807df6be2c01cc46b590122c1cd7c",
+   "sportKey": "soccer_epl",
+   "casa": "Coventry City",
+   "trasf": "Aston Villa",
+   "campionato": "Premier League",
+   "giorno": "2026-12-13",
+   "ora": "18:30",
    "esito": "2",
-   "dice": "vince Miami Heat",
-   "quota": 2.08,
-   "quotaMercato": 2.14,
-   "prob": 0.472,
-   "valore": -0.018
-  },
-  {
-   "idEvento": "477b0a9ba4b6f391f91e097122a1a0bf",
-   "sportKey": "soccer_portugal_primeira_liga",
-   "casa": "Gil Vicente",
-   "trasf": "Sporting Lisbon",
-   "campionato": "Portogallo",
-   "giorno": "2026-12-12",
-   "ora": "22:30",
-   "esito": "2",
-   "dice": "Sporting Lisbon",
-   "quota": 1.66,
-   "quotaMercato": 1.69,
-   "prob": 0.591,
-   "valore": -0.019
-  },
-  {
-   "idEvento": "2b8890e5bd604e0c0a81a306d2e26db5",
-   "sportKey": "soccer_italy_serie_a",
-   "casa": "Como",
-   "trasf": "Bologna",
-   "campionato": "Serie A",
-   "giorno": "2026-12-12",
-   "ora": "21:45",
-   "esito": "1",
-   "dice": "Como",
-   "quota": 1.59,
-   "quotaMercato": 1.63,
-   "prob": 0.616,
-   "valore": -0.021
+   "dice": "Aston Villa",
+   "quota": 1.95,
+   "quotaMercato": 2,
+   "prob": 0.5,
+   "valore": -0.025
   }
  ],
  "gioca": true,
- "giorno": "2026-12-07",
+ "giorno": "2026-12-10",
  "tipo": "DOPPIA",
- "quota": 1.61,
- "probabilita": 0.629,
- "costo": -0.012,
+ "quota": 1.58,
+ "probabilita": 0.632,
+ "costo": 0.001,
  "puntata": 5,
- "vincita": 8.05,
- "minimo888": 1.5,
- "puntaEntro": "21:30",
- "primaPartita": "22:00",
+ "vincita": 7.9,
+ "minimo888": 1.47,
+ "puntaEntro": "19:15",
+ "primaPartita": "19:45",
  "gambe": [
   {
-   "idEvento": "dce7c3c907eb304c1884dc9f87ecda2f",
-   "sportKey": "soccer_spain_la_liga",
-   "link": "https://sport.888casino.it/#/filter/football/spain/la_liga",
-   "casa": "Sevilla",
-   "trasf": "Málaga",
-   "campionato": "Liga",
-   "ora": "22:00",
-   "esito": "12",
-   "dice": "no pareggio",
-   "quota": 1.28,
-   "quotaBF": null,
-   "prob": 0.801,
-   "nSiti": 21
+   "idEvento": "0da8e11a74487a1863922177eb2253dd",
+   "sportKey": "basketball_euroleague",
+   "link": "https://sport.888casino.it/#/filter/basketball/europe/euroleague",
+   "casa": "Hapoel Tel Aviv",
+   "trasf": "ASVEL Lyon Villeurbanne",
+   "campionato": "Basketball Euroleague",
+   "ora": "20:45",
+   "esito": "1",
+   "dice": "vince Hapoel Tel Aviv",
+   "quota": 1.25,
+   "quotaBF": 1.13,
+   "prob": 0.807,
+   "nSiti": 16
   },
   {
-   "idEvento": "87f25622dfe85003e75251c017542c00",
-   "sportKey": "soccer_portugal_primeira_liga",
-   "link": "https://sport.888casino.it/#/filter/football/portugal/primeira_liga",
-   "casa": "Alverca",
-   "trasf": "Moreirense FC",
-   "campionato": "Portogallo",
-   "ora": "22:15",
-   "esito": "1X",
-   "dice": "Alverca o pareggio",
+   "idEvento": "14507e7f008c4d7cab952aec7dc9d90c",
+   "sportKey": "basketball_euroleague",
+   "link": "https://sport.888casino.it/#/filter/basketball/europe/euroleague",
+   "casa": "Fenerbahce SK",
+   "trasf": "Anadolu Efes",
+   "campionato": "Basketball Euroleague",
+   "ora": "19:45",
+   "esito": "1",
+   "dice": "vince Fenerbahce SK",
    "quota": 1.26,
-   "quotaBF": null,
-   "prob": 0.784,
-   "nSiti": 19
+   "quotaBF": 1.16,
+   "prob": 0.783,
+   "nSiti": 16
   }
  ],
  "altre": [
   {
-   "link": "https://sport.888casino.it/#/filter/football/italy/serie_a",
-   "casa": "Fiorentina",
-   "trasf": "Cagliari",
-   "campionato": "Serie A",
-   "ora": "21:45",
-   "esito": "12",
-   "dice": "no pareggio",
-   "quota": 1.32,
-   "quotaBF": null,
-   "prob": 0.756,
-   "nSiti": 25
+   "link": "https://sport.888casino.it/#/filter/basketball/europe/euroleague",
+   "casa": "Pallacanestro Olimpia Milano",
+   "trasf": "FC Bayern München",
+   "campionato": "Basketball Euroleague",
+   "ora": "21:30",
+   "esito": "1",
+   "dice": "vince Pallacanestro Olimpia Milano",
+   "quota": 1.43,
+   "quotaBF": 1.1,
+   "prob": 0.712,
+   "nSiti": 16
   },
   {
-   "link": "https://sport.888casino.it/#/filter/football/italy/serie_a",
-   "casa": "Venezia",
-   "trasf": "Sassuolo",
-   "campionato": "Serie A",
-   "ora": "19:30",
-   "esito": "12",
-   "dice": "no pareggio",
-   "quota": 1.4,
-   "quotaBF": null,
-   "prob": 0.715,
-   "nSiti": 25
+   "link": "https://sport.888casino.it/#/filter/basketball/europe/euroleague",
+   "casa": "Valencia Basket",
+   "trasf": "KK Crvena zvezda",
+   "campionato": "Basketball Euroleague",
+   "ora": "21:30",
+   "esito": "1",
+   "dice": "vince Valencia Basket",
+   "quota": 1.44,
+   "quotaBF": 1.1,
+   "prob": 0.694,
+   "nSiti": 16
+  },
+  {
+   "link": "https://sport.888casino.it/#/filter/basketball/europe/euroleague",
+   "casa": "Paris Basketball",
+   "trasf": "Real Madrid",
+   "campionato": "Basketball Euroleague",
+   "ora": "21:45",
+   "esito": "2",
+   "dice": "vince Real Madrid",
+   "quota": 1.56,
+   "quotaBF": 1.51,
+   "prob": 0.62,
+   "nSiti": 16
   }
  ]
 }
