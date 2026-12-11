@@ -742,5 +742,17 @@
   "clv": 1.6,
   "minutiPrima": 10,
   "quando": "2026-11-29T16:49:56.759Z"
+ },
+ {
+  "chiave": "2026-12-11|Sacramento Kings|Minnesota Timberwolves|2",
+  "giorno": "2026-12-11",
+  "casa": "Sacramento Kings",
+  "trasf": "Minnesota Timberwolves",
+  "esito": "2",
+  "nostra": 1.26,
+  "chiusura": 1.22,
+  "clv": 3.3,
+  "minutiPrima": 111,
+  "quando": "2026-12-11T01:19:01.730Z"
  }
 ]
