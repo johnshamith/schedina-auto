@@ -1,11 +1,11 @@
 {
- "quando": "2026-12-14T21:47:00.328Z",
- "chiamateRimaste": "347",
+ "quando": "2026-12-15T00:58:59.591Z",
+ "chiamateRimaste": "338",
  "problemi": [],
  "giorniVisti": [
   {
    "giorno": "2026-12-15",
-   "gambe": 8
+   "gambe": 4
   },
   {
    "giorno": "2026-12-16",
@@ -72,53 +72,8 @@
    "dice": "Sassuolo",
    "quota": 1.87,
    "quotaMercato": 1.92,
-   "prob": 0.531,
-   "valore": -0.008
-  },
-  {
-   "idEvento": "a3ab4b705b9367f188a0e2d2d6f99258",
-   "sportKey": "basketball_nba",
-   "casa": "Charlotte Hornets",
-   "trasf": "Toronto Raptors",
-   "campionato": "NBA",
-   "giorno": "2026-12-15",
-   "ora": "02:10",
-   "esito": "1",
-   "dice": "vince Charlotte Hornets",
-   "quota": 1.99,
-   "quotaMercato": 2.04,
-   "prob": 0.499,
-   "valore": -0.008
-  },
-  {
-   "idEvento": "8c46b2e825f00219fbdec92b9216d252",
-   "sportKey": "basketball_nba",
-   "casa": "Orlando Magic",
-   "trasf": "Philadelphia 76ers",
-   "campionato": "NBA",
-   "giorno": "2026-12-15",
-   "ora": "02:10",
-   "esito": "2",
-   "dice": "vince Philadelphia 76ers",
-   "quota": 1.82,
-   "quotaMercato": 1.86,
-   "prob": 0.544,
-   "valore": -0.009
-  },
-  {
-   "idEvento": "18b48d840f42cf5c005542fcfa5aa5d3",
-   "sportKey": "basketball_nba",
-   "casa": "Phoenix Suns",
-   "trasf": "Atlanta Hawks",
-   "campionato": "NBA",
-   "giorno": "2026-12-15",
-   "ora": "04:10",
-   "esito": "1",
-   "dice": "vince Phoenix Suns",
-   "quota": 1.88,
-   "quotaMercato": 1.94,
-   "prob": 0.526,
-   "valore": -0.011
+   "prob": 0.532,
+   "valore": -0.006
   },
   {
    "idEvento": "99bda48fd8bed04e7157ac15a1b50a9a",
@@ -130,10 +85,10 @@
    "ora": "22:00",
    "esito": "1",
    "dice": "Chelsea",
-   "quota": 2.01,
-   "quotaMercato": 2.06,
-   "prob": 0.491,
-   "valore": -0.012
+   "quota": 2.03,
+   "quotaMercato": 2.08,
+   "prob": 0.49,
+   "valore": -0.006
   },
   {
    "idEvento": "4e063d889e9d5d8bc623315204500961",
@@ -147,23 +102,53 @@
    "dice": "Sevilla",
    "quota": 1.54,
    "quotaMercato": 1.57,
-   "prob": 0.641,
+   "prob": 0.642,
    "valore": -0.012
   },
   {
-   "idEvento": "79ee9be57ec601b5ef8fba76f9f3a9e2",
-   "sportKey": "basketball_euroleague",
-   "casa": "Paris Basketball",
-   "trasf": "Olympiacos",
-   "campionato": "Basketball Euroleague",
+   "idEvento": "18b48d840f42cf5c005542fcfa5aa5d3",
+   "sportKey": "basketball_nba",
+   "casa": "Phoenix Suns",
+   "trasf": "Atlanta Hawks",
+   "campionato": "NBA",
    "giorno": "2026-12-15",
+   "ora": "04:10",
+   "esito": "1",
+   "dice": "vince Phoenix Suns",
+   "quota": 1.88,
+   "quotaMercato": 1.93,
+   "prob": 0.525,
+   "valore": -0.014
+  },
+  {
+   "idEvento": "522e09623b9c203304b3d3d82d727fd4",
+   "sportKey": "basketball_nba",
+   "casa": "Utah Jazz",
+   "trasf": "Minnesota Timberwolves",
+   "campionato": "NBA",
+   "giorno": "2026-12-15",
+   "ora": "04:10",
+   "esito": "2",
+   "dice": "vince Minnesota Timberwolves",
+   "quota": 1.47,
+   "quotaMercato": 1.49,
+   "prob": 0.67,
+   "valore": -0.015
+  },
+  {
+   "idEvento": "609b2e14389497dc5d19d823b8afba64",
+   "sportKey": "soccer_italy_serie_a",
+   "casa": "AS Roma",
+   "trasf": "Juventus",
+   "campionato": "Serie A",
+   "giorno": "2026-12-19",
    "ora": "21:45",
    "esito": "1",
-   "dice": "vince Paris Basketball",
-   "quota": 2.08,
-   "quotaMercato": 2.14,
-   "prob": 0.474,
-   "valore": -0.014
+   "dice": "AS Roma",
+   "quota": 1.97,
+   "quotaMercato": 2.02,
+   "prob": 0.498,
+   "valore": -0.019
   },
   {
    "idEvento": "4f187b95a94aa710c1110225c05a7313",
@@ -181,19 +166,19 @@
    "valore": -0.019
   },
   {
-   "idEvento": "288428111619a0d62ffbfe45224bf9f9",
-   "sportKey": "basketball_nba",
-   "casa": "Memphis Grizzlies",
-   "trasf": "Golden State Warriors",
-   "campionato": "NBA",
+   "idEvento": "79ee9be57ec601b5ef8fba76f9f3a9e2",
+   "sportKey": "basketball_euroleague",
+   "casa": "Paris Basketball",
+   "trasf": "Olympiacos",
+   "campionato": "Basketball Euroleague",
    "giorno": "2026-12-15",
-   "ora": "03:10",
+   "ora": "21:45",
    "esito": "2",
-   "dice": "vince Golden State Warriors",
-   "quota": 1.95,
-   "quotaMercato": 2,
-   "prob": 0.503,
-   "valore": -0.02
+   "dice": "vince Olympiacos",
+   "quota": 1.86,
+   "quotaMercato": 1.91,
+   "prob": 0.526,
+   "valore": -0.022
   },
   {
    "idEvento": "66cb0f1b125af7ca4659af3183762b24",
@@ -207,36 +192,51 @@
    "dice": "Arsenal",
    "quota": 1.45,
    "quotaMercato": 1.48,
-   "prob": 0.675,
-   "valore": -0.022
+   "prob": 0.673,
+   "valore": -0.024
   },
   {
-   "idEvento": "28bfbdee12aebdbb2d7447d3b355f1ef",
+   "idEvento": "b6df888a4e89e3e431437e7d5bc8c56b",
    "sportKey": "soccer_spain_la_liga",
-   "casa": "Rayo Vallecano",
-   "trasf": "Málaga",
+   "casa": "Alavés",
+   "trasf": "Elche CF",
    "campionato": "Liga",
    "giorno": "2026-12-20",
-   "ora": "15:00",
+   "ora": "19:30",
    "esito": "1",
-   "dice": "Rayo Vallecano",
-   "quota": 1.65,
-   "quotaMercato": 1.68,
-   "prob": 0.591,
+   "dice": "Alavés",
+   "quota": 1.79,
+   "quotaMercato": 1.84,
+   "prob": 0.545,
    "valore": -0.024
+  },
+  {
+   "idEvento": "986482be02b11ae3818dd624e2463771",
+   "sportKey": "soccer_netherlands_eredivisie",
+   "casa": "SC Telstar",
+   "trasf": "Willem II",
+   "campionato": "Olanda",
+   "giorno": "2026-12-18",
+   "ora": "21:00",
+   "esito": "1",
+   "dice": "SC Telstar",
+   "quota": 1.72,
+   "quotaMercato": 1.76,
+   "prob": 0.565,
+   "valore": -0.028
   }
  ],
  "gioca": true,
  "giorno": "2026-12-15",
- "tipo": "TRIPLA",
- "quota": 2.21,
- "probabilita": 0.437,
- "costo": 0.035,
+ "tipo": "DOPPIA",
+ "quota": 1.7,
+ "probabilita": 0.571,
+ "costo": 0.03,
  "puntata": 5,
- "vincita": 11.05,
- "minimo888": 2.06,
- "puntaEntro": "01:40",
- "primaPartita": "02:10",
+ "vincita": 8.5,
+ "minimo888": 1.58,
+ "puntaEntro": "20:45",
+ "primaPartita": "21:15",
  "gambe": [
   {
    "idEvento": "7e47a24eae205553e36ad8a3cae3a805",
@@ -254,38 +254,8 @@
    "nSiti": 18
   },
   {
-   "idEvento": "f4d948ed327d7ce30cc713731b47fee0",
-   "sportKey": "basketball_nba",
-   "link": "https://sport.888casino.it/#/filter/basketball/usa/nba",
-   "casa": "Detroit Pistons",
-   "trasf": "Brooklyn Nets",
-   "campionato": "NBA",
-   "ora": "02:10",
-   "esito": "1",
-   "dice": "vince Detroit Pistons",
-   "quota": 1.31,
-   "quotaBF": 1.29,
-   "prob": 0.759,
-   "nSiti": 25
-  },
-  {
-   "idEvento": "c4840ea749393e514e5c22fa27b3ee75",
-   "sportKey": "basketball_nba",
-   "link": "https://sport.888casino.it/#/filter/basketball/usa/nba",
-   "casa": "Chicago Bulls",
-   "trasf": "Miami Heat",
-   "campionato": "NBA",
-   "ora": "03:10",
-   "esito": "2",
-   "dice": "vince Miami Heat",
-   "quota": 1.34,
-   "quotaBF": 1.32,
-   "prob": 0.744,
-   "nSiti": 25
-  }
- ],
- "altre": [
-  {
+   "idEvento": "ebc186acd22154e206004cc1b367deeb",
+   "sportKey": "basketball_euroleague",
    "link": "https://sport.888casino.it/#/filter/basketball/europe/euroleague",
    "casa": "Fenerbahce SK",
    "trasf": "Hapoel Tel Aviv",
@@ -295,35 +265,11 @@
    "dice": "vince Fenerbahce SK",
    "quota": 1.35,
    "quotaBF": 1.29,
-   "prob": 0.741,
+   "prob": 0.738,
    "nSiti": 20
-  },
-  {
-   "link": "https://sport.888casino.it/#/filter/basketball/usa/nba",
-   "casa": "Boston Celtics",
-   "trasf": "Washington Wizards",
-   "campionato": "NBA",
-   "ora": "02:40",
-   "esito": "1",
-   "dice": "vince Boston Celtics",
-   "quota": 1.36,
-   "quotaBF": 1.34,
-   "prob": 0.729,
-   "nSiti": 25
-  },
-  {
-   "link": "https://sport.888casino.it/#/filter/basketball/usa/nba",
-   "casa": "Dallas Mavericks",
-   "trasf": "Milwaukee Bucks",
-   "campionato": "NBA",
-   "ora": "03:10",
-   "esito": "1",
-   "dice": "vince Dallas Mavericks",
-   "quota": 1.37,
-   "quotaBF": 1.34,
-   "prob": 0.722,
-   "nSiti": 25
-  },
+  }
+ ],
+ "altre": [
   {
    "link": "https://sport.888casino.it/#/filter/basketball/usa/nba",
    "casa": "Los Angeles Lakers",
@@ -332,9 +278,9 @@
    "ora": "05:10",
    "esito": "1",
    "dice": "vince Los Angeles Lakers",
-   "quota": 1.38,
-   "quotaBF": 1.36,
-   "prob": 0.719,
+   "quota": 1.37,
+   "quotaBF": 1.35,
+   "prob": 0.724,
    "nSiti": 25
   },
   {
@@ -345,9 +291,9 @@
    "ora": "04:10",
    "esito": "2",
    "dice": "vince Minnesota Timberwolves",
-   "quota": 1.55,
-   "quotaBF": 1.52,
-   "prob": 0.641,
+   "quota": 1.49,
+   "quotaBF": 1.47,
+   "prob": 0.67,
    "nSiti": 25
   }
  ]
