@@ -754,5 +754,29 @@
   "clv": 3.3,
   "minutiPrima": 111,
   "quando": "2026-12-11T01:19:01.730Z"
+ },
+ {
+  "chiave": "2026-12-19|Bournemouth|Coventry City|12",
+  "giorno": "2026-12-19",
+  "casa": "Bournemouth",
+  "trasf": "Coventry City",
+  "esito": "12",
+  "nostra": 1.25,
+  "chiusura": 1.18,
+  "clv": 5.9,
+  "minutiPrima": 63,
+  "quando": "2026-12-19T13:56:41.831Z"
+ },
+ {
+  "chiave": "2026-12-19|Augsburg|SC Paderborn|12",
+  "giorno": "2026-12-19",
+  "casa": "Augsburg",
+  "trasf": "SC Paderborn",
+  "esito": "12",
+  "nostra": 1.25,
+  "chiusura": 1.18,
+  "clv": 5.9,
+  "minutiPrima": 33,
+  "quando": "2026-12-19T13:56:42.305Z"
  }
 ]
