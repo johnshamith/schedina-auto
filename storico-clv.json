@@ -790,5 +790,29 @@
   "clv": 4.3,
   "minutiPrima": 79,
   "quando": "2026-12-22T15:40:48.938Z"
+ },
+ {
+  "chiave": "2026-12-26|Ipswich Town|Brentford|X2",
+  "giorno": "2026-12-26",
+  "casa": "Ipswich Town",
+  "trasf": "Brentford",
+  "esito": "X2",
+  "nostra": 1.25,
+  "chiusura": 1.2,
+  "clv": 4.2,
+  "minutiPrima": 13,
+  "quando": "2026-12-26T14:46:56.744Z"
+ },
+ {
+  "chiave": "2026-12-26|Fulham|Brighton and Hove Albion|X2",
+  "giorno": "2026-12-26",
+  "casa": "Fulham",
+  "trasf": "Brighton and Hove Albion",
+  "esito": "X2",
+  "nostra": 1.27,
+  "chiusura": 1.19,
+  "clv": 6.7,
+  "minutiPrima": 13,
+  "quando": "2026-12-26T14:46:57.261Z"
  }
 ]
