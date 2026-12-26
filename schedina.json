@@ -1,19 +1,15 @@
 {
- "quando": "2026-12-25T11:51:20.957Z",
- "chiamateRimaste": "228",
+ "quando": "2026-12-26T11:20:12.362Z",
+ "chiamateRimaste": "219",
  "problemi": [],
  "giorniVisti": [
-  {
-   "giorno": "2026-12-25",
-   "gambe": 2
-  },
   {
    "giorno": "2026-12-26",
    "gambe": 9
   },
   {
    "giorno": "2026-12-27",
-   "gambe": 4
+   "gambe": 5
   },
   {
    "giorno": "2026-12-28",
@@ -21,7 +17,7 @@
   },
   {
    "giorno": "2026-12-29",
-   "gambe": 8
+   "gambe": 7
   },
   {
    "giorno": "2026-12-30",
@@ -70,21 +66,6 @@
  ],
  "betfair": [
   {
-   "idEvento": "b300497fe14bab13c503f9fd2dab7dc0",
-   "sportKey": "basketball_euroleague",
-   "casa": "Saski Baskonia",
-   "trasf": "Valencia Basket",
-   "campionato": "Basketball Euroleague",
-   "giorno": "2026-12-29",
-   "ora": "21:30",
-   "esito": "2",
-   "dice": "vince Valencia Basket",
-   "quota": 1.5,
-   "quotaMercato": 1.53,
-   "prob": 0.684,
-   "valore": 0.025
-  },
-  {
    "idEvento": "548e3a827dcbe0ca258fc8b87c6cf651",
    "sportKey": "soccer_italy_serie_a",
    "casa": "AS Roma",
@@ -109,54 +90,24 @@
    "ora": "19:00",
    "esito": "2",
    "dice": "Como",
-   "quota": 2.2,
-   "quotaMercato": 2.26,
+   "quota": 2.18,
+   "quotaMercato": 2.24,
    "prob": 0.453,
-   "valore": -0.004
+   "valore": -0.013
   },
   {
-   "idEvento": "f5387f42bf1e682bd490c4fd05c42f4b",
-   "sportKey": "soccer_portugal_primeira_liga",
-   "casa": "Benfica",
-   "trasf": "Sporting Lisbon",
-   "campionato": "Portogallo",
-   "giorno": "2026-12-29",
-   "ora": "22:45",
-   "esito": "1",
-   "dice": "Benfica",
-   "quota": 1.74,
-   "quotaMercato": 1.78,
-   "prob": 0.57,
-   "valore": -0.008
-  },
-  {
-   "idEvento": "d60e7fc0690e4dff121a086395e24de4",
-   "sportKey": "basketball_nba",
-   "casa": "Boston Celtics",
-   "trasf": "Miami Heat",
-   "campionato": "NBA",
-   "giorno": "2026-12-25",
-   "ora": "21:30",
-   "esito": "1",
-   "dice": "vince Boston Celtics",
-   "quota": 1.46,
-   "quotaMercato": 1.48,
-   "prob": 0.679,
-   "valore": -0.009
-  },
-  {
-   "idEvento": "f75d58e41afc77de7f5e1fbf892a579d",
+   "idEvento": "11f8dde7b5944d106be79aee8c88f4db",
    "sportKey": "soccer_epl",
-   "casa": "Manchester United",
-   "trasf": "Sunderland",
+   "casa": "Hull City",
+   "trasf": "Leeds United",
    "campionato": "Premier League",
-   "giorno": "2026-12-30",
+   "giorno": "2026-12-29",
    "ora": "21:30",
-   "esito": "1",
-   "dice": "Manchester United",
-   "quota": 1.66,
-   "quotaMercato": 1.69,
-   "prob": 0.595,
+   "esito": "2",
+   "dice": "Leeds United",
+   "quota": 1.78,
+   "quotaMercato": 1.82,
+   "prob": 0.554,
    "valore": -0.013
   },
   {
@@ -175,49 +126,19 @@
    "valore": -0.013
   },
   {
-   "idEvento": "85a2379bc49135f2759709e55af0c4c6",
+   "idEvento": "3301eda55963f5f3b07831c63daf38c8",
    "sportKey": "basketball_nba",
-   "casa": "Golden State Warriors",
-   "trasf": "Denver Nuggets",
+   "casa": "Chicago Bulls",
+   "trasf": "Detroit Pistons",
    "campionato": "NBA",
-   "giorno": "2026-12-26",
-   "ora": "05:30",
-   "esito": "2",
-   "dice": "vince Denver Nuggets",
-   "quota": 1.54,
-   "quotaMercato": 1.57,
-   "prob": 0.641,
-   "valore": -0.013
-  },
-  {
-   "idEvento": "2b7218aa25cf98318a40e6f2469a5c5d",
-   "sportKey": "basketball_nba",
-   "casa": "Minnesota Timberwolves",
-   "trasf": "Oklahoma City Thunder",
-   "campionato": "NBA",
-   "giorno": "2026-12-26",
-   "ora": "03:00",
-   "esito": "1",
-   "dice": "vince Minnesota Timberwolves",
-   "quota": 1.51,
-   "quotaMercato": 1.54,
-   "prob": 0.653,
-   "valore": -0.014
-  },
-  {
-   "idEvento": "35e5fdddd98872b3c4efe4a58ce46563",
-   "sportKey": "soccer_epl",
-   "casa": "Coventry City",
-   "trasf": "Chelsea",
-   "campionato": "Premier League",
    "giorno": "2026-12-27",
-   "ora": "16:00",
+   "ora": "03:10",
    "esito": "2",
-   "dice": "Chelsea",
-   "quota": 1.68,
-   "quotaMercato": 1.72,
-   "prob": 0.586,
-   "valore": -0.016
+   "dice": "vince Detroit Pistons",
+   "quota": 1.64,
+   "quotaMercato": 1.67,
+   "prob": 0.602,
+   "valore": -0.013
   },
   {
    "idEvento": "6c6e37e9f543534624f7d133c221021f",
@@ -231,34 +152,109 @@
    "dice": "Celta Vigo",
    "quota": 1.9,
    "quotaMercato": 1.95,
-   "prob": 0.517,
+   "prob": 0.518,
+   "valore": -0.016
+  },
+  {
+   "idEvento": "c93e7c4124dedbbbdae8c014f49b46ce",
+   "sportKey": "basketball_nba",
+   "casa": "Dallas Mavericks",
+   "trasf": "Phoenix Suns",
+   "campionato": "NBA",
+   "giorno": "2026-12-27",
+   "ora": "03:10",
+   "esito": "1",
+   "dice": "vince Dallas Mavericks",
+   "quota": 1.67,
+   "quotaMercato": 1.7,
+   "prob": 0.589,
+   "valore": -0.016
+  },
+  {
+   "idEvento": "b300497fe14bab13c503f9fd2dab7dc0",
+   "sportKey": "basketball_euroleague",
+   "casa": "Saski Baskonia",
+   "trasf": "Valencia Basket",
+   "campionato": "Basketball Euroleague",
+   "giorno": "2026-12-29",
+   "ora": "21:30",
+   "esito": "2",
+   "dice": "vince Valencia Basket",
+   "quota": 1.49,
+   "quotaMercato": 1.52,
+   "prob": 0.66,
    "valore": -0.017
   },
   {
-   "idEvento": "a6555e8b7252dfb32f1817fc8c59ad83",
+   "idEvento": "d9c0710852c86a326f1fc450fb4c25cd",
    "sportKey": "basketball_nba",
-   "casa": "New York Knicks",
-   "trasf": "San Antonio Spurs",
+   "casa": "Brooklyn Nets",
+   "trasf": "New Orleans Pelicans",
    "campionato": "NBA",
-   "giorno": "2026-12-25",
-   "ora": "19:00",
-   "esito": "2",
-   "dice": "vince San Antonio Spurs",
-   "quota": 1.5,
-   "quotaMercato": 1.53,
-   "prob": 0.655,
+   "giorno": "2026-12-27",
+   "ora": "01:10",
+   "esito": "1",
+   "dice": "vince Brooklyn Nets",
+   "quota": 1.79,
+   "quotaMercato": 1.83,
+   "prob": 0.549,
    "valore": -0.017
+  },
+  {
+   "idEvento": "a9308d139486c3c9767c76add61aada4",
+   "sportKey": "soccer_epl",
+   "casa": "Ipswich Town",
+   "trasf": "Brentford",
+   "campionato": "Premier League",
+   "giorno": "2026-12-26",
+   "ora": "17:00",
+   "esito": "2",
+   "dice": "Brentford",
+   "quota": 1.72,
+   "quotaMercato": 1.76,
+   "prob": 0.57,
+   "valore": -0.019
+  },
+  {
+   "idEvento": "e2a2fa09d2bd02cdc67c863c701b4d39",
+   "sportKey": "soccer_epl",
+   "casa": "Fulham",
+   "trasf": "Brighton and Hove Albion",
+   "campionato": "Premier League",
+   "giorno": "2026-12-26",
+   "ora": "17:00",
+   "esito": "2",
+   "dice": "Brighton and Hove Albion",
+   "quota": 1.84,
+   "quotaMercato": 1.89,
+   "prob": 0.533,
+   "valore": -0.019
+  },
+  {
+   "idEvento": "f75d58e41afc77de7f5e1fbf892a579d",
+   "sportKey": "soccer_epl",
+   "casa": "Manchester United",
+   "trasf": "Sunderland",
+   "campionato": "Premier League",
+   "giorno": "2026-12-30",
+   "ora": "21:30",
+   "esito": "1",
+   "dice": "Manchester United",
+   "quota": 1.65,
+   "quotaMercato": 1.68,
+   "prob": 0.594,
+   "valore": -0.02
   }
  ],
  "gioca": true,
  "giorno": "2026-12-26",
  "tipo": "TRIPLA",
- "quota": 2.05,
- "probabilita": 0.487,
- "costo": 0.002,
+ "quota": 1.98,
+ "probabilita": 0.509,
+ "costo": -0.008,
  "puntata": 5,
- "vincita": 10.25,
- "minimo888": 1.91,
+ "vincita": 9.9,
+ "minimo888": 1.84,
  "puntaEntro": "16:30",
  "primaPartita": "17:00",
  "gambe": [
@@ -272,24 +268,9 @@
    "ora": "19:30",
    "esito": "12",
    "dice": "no pareggio",
-   "quota": 1.26,
+   "quota": 1.25,
    "quotaBF": null,
-   "prob": 0.793,
-   "nSiti": 25
-  },
-  {
-   "idEvento": "7064340b123ba9c9621fc6e531258efa",
-   "sportKey": "soccer_epl",
-   "link": "https://sport.888casino.it/#/filter/football/england/premier_league",
-   "casa": "Everton",
-   "trasf": "Sunderland",
-   "campionato": "Premier League",
-   "ora": "17:00",
-   "esito": "1X",
-   "dice": "Everton o pareggio",
-   "quota": 1.26,
-   "quotaBF": null,
-   "prob": 0.793,
+   "prob": 0.811,
    "nSiti": 25
   },
   {
@@ -300,16 +281,16 @@
    "trasf": "Brentford",
    "campionato": "Premier League",
    "ora": "17:00",
-   "esito": "12",
-   "dice": "no pareggio",
-   "quota": 1.29,
+   "esito": "X2",
+   "dice": "Brentford o pareggio",
+   "quota": 1.25,
    "quotaBF": null,
-   "prob": 0.775,
+   "prob": 0.799,
    "nSiti": 25
-  }
- ],
- "altre": [
+  },
   {
+   "idEvento": "e2a2fa09d2bd02cdc67c863c701b4d39",
+   "sportKey": "soccer_epl",
    "link": "https://sport.888casino.it/#/filter/football/england/premier_league",
    "casa": "Fulham",
    "trasf": "Brighton and Hove Albion",
@@ -317,9 +298,24 @@
    "ora": "17:00",
    "esito": "X2",
    "dice": "Brighton and Hove Albion o pareggio",
-   "quota": 1.3,
+   "quota": 1.27,
    "quotaBF": null,
-   "prob": 0.77,
+   "prob": 0.786,
+   "nSiti": 25
+  }
+ ],
+ "altre": [
+  {
+   "link": "https://sport.888casino.it/#/filter/football/england/premier_league",
+   "casa": "Everton",
+   "trasf": "Sunderland",
+   "campionato": "Premier League",
+   "ora": "17:00",
+   "esito": "1X",
+   "dice": "Everton o pareggio",
+   "quota": 1.27,
+   "quotaBF": null,
+   "prob": 0.783,
    "nSiti": 25
   },
   {
@@ -330,9 +326,9 @@
    "ora": "22:00",
    "esito": "12",
    "dice": "no pareggio",
-   "quota": 1.3,
+   "quota": 1.33,
    "quotaBF": null,
-   "prob": 0.767,
+   "prob": 0.754,
    "nSiti": 25
   },
   {
@@ -343,9 +339,9 @@
    "ora": "17:00",
    "esito": "12",
    "dice": "no pareggio",
-   "quota": 1.36,
+   "quota": 1.37,
    "quotaBF": null,
-   "prob": 0.733,
+   "prob": 0.73,
    "nSiti": 25
   },
   {
@@ -356,23 +352,23 @@
    "ora": "14:30",
    "esito": "12",
    "dice": "no pareggio",
-   "quota": 1.37,
+   "quota": 1.38,
    "quotaBF": null,
-   "prob": 0.731,
+   "prob": 0.729,
    "nSiti": 25
   },
   {
    "link": "https://sport.888casino.it/#/filter/basketball/usa/nba",
-   "casa": "Minnesota Timberwolves",
-   "trasf": "Oklahoma City Thunder",
+   "casa": "Washington Wizards",
+   "trasf": "Portland Trail Blazers",
    "campionato": "NBA",
-   "ora": "03:00",
-   "esito": "1",
-   "dice": "vince Minnesota Timberwolves",
-   "quota": 1.54,
-   "quotaBF": 1.51,
-   "prob": 0.653,
-   "nSiti": 25
+   "ora": "20:10",
+   "esito": "2",
+   "dice": "vince Portland Trail Blazers",
+   "quota": 1.48,
+   "quotaBF": 1.46,
+   "prob": 0.669,
+   "nSiti": 24
   }
  ]
 }
